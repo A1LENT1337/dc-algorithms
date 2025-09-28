@@ -60,7 +60,15 @@ Measured for n ∈ {1000, 2000, 5000, 10000, 20000, 50000, 100000}.
     - Select: small depth, linear work each step.
     - Closest Pair: ~ log₂n depth.
 
-*(Insert Excel/Google Sheets graphs here)*
+## 📊 Experimental Results
+### Time vs n
+
+### Depth vs n
+
+### Comparisons vs n
+
+### Summary Table
+![summary.png](summary.png)
 
 ---
 
